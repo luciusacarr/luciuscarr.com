@@ -1,0 +1,29 @@
+:root { --ink:#1c1c1c; --soft:#5d5d5d; --line:#e2e2e2; --link:#1a4f8b; --bg:#fdfdfb; }
+@media (prefers-color-scheme: dark) { :root { --ink:#e6e6e6; --soft:#a3a3a3; --line:#333; --link:#8ab4e8; --bg:#161616; } }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.65 Georgia, "Times New Roman", serif; }
+main, header, footer { max-width: 40rem; margin: 0 auto; padding: 0 1.25rem; }
+header { padding-top: 2.5rem; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+header .site { font-size: 1.35rem; font-weight: bold; text-decoration: none; color: var(--ink); }
+header nav { margin-top: .3rem; font-size: .95rem; }
+header nav a { margin-right: 1rem; }
+a { color: var(--link); }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 2rem 0 .3rem; text-wrap: balance; }
+h2 { font-size: 1.2rem; margin: 2rem 0 .4rem; }
+.meta { color: var(--soft); font-size: .9rem; margin: 0 0 1.5rem; }
+.post-list { list-style: none; padding: 0; }
+.post-list li { padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.post-list a.title { font-size: 1.15rem; font-weight: bold; text-decoration: none; }
+.post-list p { margin: .3rem 0 0; color: var(--soft); font-size: .97rem; }
+.box { border-left: 3px solid var(--line); padding: .1rem 1rem; margin: 1.3rem 0; }
+.status { font-size: .92rem; color: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: .7rem 1rem; margin: 1.5rem 0; }
+.katex-display { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
+footer { margin-top: 3rem; padding-top: 1rem; padding-bottom: 2.5rem; border-top: 1px solid var(--line); color: var(--soft); font-size: .88rem; }
+
+.sort { margin: 1.5rem 0 0; font-size: .92rem; color: var(--soft); }
+.sort button { font: inherit; color: var(--link); background: none; border: 1px solid var(--line); border-radius: 999px; padding: .15rem .8rem; margin-left: .35rem; cursor: pointer; }
+.sort button[aria-pressed="true"] { color: var(--bg); background: var(--ink); border-color: var(--ink); }
+.sort button:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+.post-list p.tags { font-size: .82rem; margin-top: .35rem; }
+.post-list p.tags span { margin-right: .9rem; letter-spacing: .02em; }
+.post-list li.group { padding: 1.4rem 0 .3rem; border-bottom: 1px solid var(--line); font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--soft); }
